@@ -1,5 +1,4 @@
 import {useState} from "react";
-import {FaArrowAltCircleLeft, FaArrowAltCircleRight} from "react-icons/fa";
 
 export default function Expertise() {
 
@@ -30,7 +29,7 @@ export default function Expertise() {
         setCurrent(current === 0 ? expertises.length - 1 : current - 1)
     }
 
-    return (
+    /*return (
         <div id={'expertise'}
              className={'flex flex-col items-center h-screen mx-auto max-w-[1000px]'}>
             <h1 className={'text-2xl font-bold text-center p-4 capitalize'}>core technology consulting
@@ -57,6 +56,14 @@ export default function Expertise() {
                 })
                 }
             </div>
+        </div>
+    )*/
+
+    return (
+        <div id={'expertise'}
+             className={'flex flex-col items-center h-screen mx-auto max-w-[1000px]'}>
+
+
         </div>
     )
 }
