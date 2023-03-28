@@ -3,6 +3,7 @@ import {Inter} from 'next/font/google'
 import Hero from "@/components/Hero";
 import Expertise from "@/components/Expertise";
 import CaseStudies from "@/components/caseStudies";
+import CTO from "@/components/cto";
 
 const inter = Inter({subsets: ['latin']})
 
@@ -21,6 +22,7 @@ export default function Home() {
                   message={'delivering custom solutions for sustainable growth'}/>
             <Expertise/>
             <CaseStudies/>
+            <CTO/>
             {/*<Services/>*/}
             {/*<Realization/>*/}
             {/*<ContactCTA/>*/}
