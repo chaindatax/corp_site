@@ -10,7 +10,7 @@ export default function CTAButton({cta_message}: Props) {
 
     const handleModalOn = () => {
         setModalOn(!modalOn)
-        console.log("change modal:", modalOn)
+        // console.log("change modal:", modalOn)
     }
 
     return (
