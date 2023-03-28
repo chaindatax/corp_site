@@ -2,6 +2,7 @@ import sendgrid from '@sendgrid/mail'
 import * as httpStatus from 'http-status';
 import {NextApiRequest, NextApiResponse} from "next";
 
+
 interface SendRequest extends NextApiRequest {
     body: {
         email: string,
@@ -21,7 +22,6 @@ export default async function sendEmail(req: SendRequest, res: NextApiResponse) 
 
     // console.log("REQ.BODY", req.body);
     const msg = {
-        // to: `${req.body.email}`,
         to: "contact@chaindatax.com",
         from: "contact@chaindatax.com",
         subject: "new contact request",
@@ -38,16 +38,5 @@ export default async function sendEmail(req: SendRequest, res: NextApiResponse) 
         console.error("error sending email ", error);
         return res.status(error.statusCode || httpStatus.INTERNAL_SERVER_ERROR).json({error: error.message});
     }
-
-    //
-    // // console.log(msg)
-    // sendgrid.send(msg).then(() => {
-    //     console.log("email sent")
-    // }).catch((error: any) => {
-    //     console.error(error);
-    //     return res.status(error.statusCode || httpStatus.INTERNAL_SERVER_ERROR).json({error: error.message});
-    // })
-    // return res.status(httpStatus.OK).json({success: true})
-    // // return res.status(200).redirect("/?success=true");
 }
 

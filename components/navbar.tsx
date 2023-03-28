@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {AiOutlineClose, AiOutlineMenu} from "react-icons/ai";
 import {useEffect, useState} from "react";
+import ContactModal from "@/components/ContactModal";
 
 export default function Navbar() {
 
@@ -8,10 +9,40 @@ export default function Navbar() {
     const [color, setColor] = useState('transparent')
     const [textColor, setTextColor] = useState('white')
 
+    const [modalOn, setModalOn] = useState(false)
+
+    const handleModalOn = () => {
+        setModalOn(!modalOn)
+        handleNav()
+        // console.log("change modal:", modalOn)
+    }
 
     const handleNav = () => {
         setNav(!nav)
     }
+
+    const navLinks = [
+        {
+            title: "home",
+            link: "/"
+        }, {
+            title: "CTO as a Service",
+            link: "/#cto"
+        }, {
+            title: "blockchain",
+            link: "/#blockchain"
+        }, {
+            title: "AI",
+            link: "/#ml"
+        }, /*{
+            title: "blog",
+            link: "/"
+        }, {
+            title: "about",
+            link: "/"
+        },*/
+
+    ]
 
     useEffect(() => {
         const changeColor = () => {
@@ -34,13 +65,18 @@ export default function Navbar() {
                     <h1 style={{color: `${textColor}`}} className={'font-bold text-4xl'}>ChainDataX</h1>
                 </Link>
                 <ul style={{color: `${textColor}`}} className={'hidden sm:flex'}>
-                    <li className={'p-4 '}><Link href={'/'}>home</Link></li>
-                    <li className={'p-4 '}><Link href={'/#expertise'}>expertise</Link></li>
-                    <li className={'p-4 '}><Link href={'/'}>case studies</Link></li>
-                    <li className={'p-4 '}><Link href={'/'}>blog</Link></li>
-                    <li className={'p-4 '}><Link href={'/'}>about</Link></li>
-                    <li className={'p-4 '}><Link href={'/'}>contact</Link></li>
+                    {navLinks.map((elm, index) => {
+                        return (
+                            // eslint-disable-next-line react/jsx-key
+                            <li className={'p-4 first-letter:capitalize'}><Link href={elm.link}>{elm.title}</Link></li>
+                        )
+                    })}
+                    <li className={'p-4 first-letter:capitalize'}><Link href={'/'}
+                                                                        onClick={handleModalOn}>contact</Link></li>
                 </ul>
+
+                {modalOn && <ContactModal setVisible={setModalOn}/>}
+
                 {/*mobile button*/}
                 <div onClick={handleNav} className={'block sm:hidden z-10'}>
                     {nav ? <AiOutlineClose size={'20'} style={{color: `${textColor}`}}/> :
@@ -54,18 +90,17 @@ export default function Navbar() {
                             : 'sm:hidden absolute top-0 -left-full bottom-0 right-0 flex justify-center items-center w-full h-screen bg-black text-center ease-in duration-300'
                     }>
                     <ul>
-                        <li onClick={handleNav} className={'p-4 text-4xxl hover:text-gray-500'}><Link
-                            href={'/'}>home</Link></li>
-                        <li onClick={handleNav} className={'p-4 text-4xxl hover:text-gray-500'}><Link
-                            href={'/#expertise'}>expertise</Link>
-                        </li>
-                        <li onClick={handleNav} className={'p-4 text-4xxl hover:text-gray-500'}><Link href={'/'}>case
-                            studies</Link></li>
-                        <li onClick={handleNav} className={'p-4 text-4xxl hover:text-gray-500'}><Link
-                            href={'/'}>blog</Link></li>
-                        <li onClick={handleNav} className={'p-4 text-4xxl hover:text-gray-500'}><Link
-                            href={'/'}>about</Link></li>
-                        <li onClick={handleNav} className={'p-4 text-4xxl hover:text-gray-500'}><Link
+                        {navLinks.map((elm, index) => {
+                            return (
+                                // eslint-disable-next-line react/jsx-key
+                                <li onClick={handleNav}
+                                    className={'p-4 text-4xxl hover:text-gray-500 first-letter:capitalize'}>
+                                    <Link href={elm.link}>{elm.title}</Link></li>
+                            )
+                        })}
+
+                        <li onClick={handleModalOn}
+                            className={'p-4 text-4xxl hover:text-gray-500 first-letter:capitalize'}><Link
                             href={'/'}>contact</Link></li>
                     </ul>
                 </div>

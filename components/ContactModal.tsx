@@ -41,7 +41,6 @@ export default function ContactModal({setVisible}: Props) {
             },
             body: JSON.stringify(data),
         }).then(async (res) => {
-            console.log("pipo")
             setResult(await res.json())
             handleModalOn()
         })

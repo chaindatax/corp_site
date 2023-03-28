@@ -1,13 +1,14 @@
 import Head from 'next/head'
 import {Inter} from 'next/font/google'
 import Hero from "@/components/Hero";
-import Expertise from "@/components/Expertise";
-import CaseStudies from "@/components/caseStudies";
 import CTO from "@/components/cto";
+import Blockchain from "@/components/blockchain";
+import MachineLearning from "@/components/machinelearning";
 
 const inter = Inter({subsets: ['latin']})
 
 export default function Home() {
+
     return (
         <div>
             <Head>
@@ -20,10 +21,11 @@ export default function Home() {
             {/*<Header/>*/}
             <Hero heading={'your trusted technology partner'}
                   message={'delivering custom solutions for sustainable growth'}/>
-            <Expertise/>
-            <CaseStudies/>
+            {/*<Expertise/>*/}
+            {/*<CaseStudies/>*/}
             <CTO/>
-            {/*<Services/>*/}
+            <Blockchain/>
+            <MachineLearning/>
             {/*<Realization/>*/}
             {/*<ContactCTA/>*/}
             {/*<IdeaRequest/>*/}

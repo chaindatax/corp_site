@@ -1,7 +1,8 @@
-import '@/styles/globals.scss'
+import '@/styles/globals.css'
 import type {AppProps} from 'next/app'
 import Navbar from "@/components/navbar";
 import localFont from 'next/font/local';
+import {useEffect} from "react";
 
 const neueHaasFont = localFont({
     src: [
@@ -33,6 +34,13 @@ const neueHaasFont = localFont({
 })
 
 export default function App({Component, pageProps}: AppProps) {
+
+    useEffect(() => {
+        console.log("%cWelcome to ChainDataX", 'font-size: 20px; background-color:blue; color:white')
+        console.log("%ccontact us at : contact (at) chaindatax (dot) com", 'font-size: 15px; background-color:blue; color:white')
+    }, []);
+
+
     return (
         <main className={`${neueHaasFont.variable} font-sans`}>
             <Navbar/>

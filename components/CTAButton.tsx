@@ -16,14 +16,13 @@ export default function CTAButton({cta_message}: Props) {
     return (
         <div>
             <button
-                className={'link--arrowed inline-flex py-2 px-4 rounded bg-blue-600 hover:bg-black text-white font-bold text-center md:w-60 justify-center items-center'}
+                className={'inline-flex py-2 px-4 rounded bg-blue-600 hover:bg-black text-white font-bold text-center w-fit justify-center items-center'}
                 onClick={handleModalOn}
             >
                 <div
                     className={'mx-3 first-letter:capitalize'}>
                     {cta_message}
                 </div>
-                {/*<AiOutlineArrowRight size={'1.5rem'}/>*/}
 
                 {/* left arrow from https://heroicons.com/ */}
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">
