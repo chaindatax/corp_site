@@ -12,8 +12,8 @@ export default function SectionContent({content_details}: { content: [{ title: s
             {content_details.content.map((elm, index) => {
                 return (
                     <div key={index} className={''}>
-                        <h4 className={'text-blue-500'}>{elm.title}</h4>
-                        <p className={'text-gray-600 '}>{elm.content}</p>
+                        <h4 className={'text-blue-500 '}>{elm.title}</h4>
+                        <p className={'text-gray-600'}>{elm.content}</p>
                     </div>
                 )
             })

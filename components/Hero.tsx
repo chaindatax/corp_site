@@ -19,7 +19,7 @@ export default function Hero({heading, message}: Props) {
         <section id={'hero'} className={'relative'}>
             <video autoPlay loop muted playsInline controls={false}
                    className={'absolute top-0 right-0 bottom-0 z-1 inset-0 w-screen h-screen object-cover'}>
-                <source src={'https://d1h0qth09443fp.cloudfront.net/public/Pexels_Videos_1943483.mp4'}
+                <source src={'https://d1h0qth09443fp.cloudfront.net/public/Splash.mp4'}
                         type={'video/mp4'}/>
                 Your browser does not support the video tag.
             </video>
@@ -31,8 +31,8 @@ export default function Hero({heading, message}: Props) {
 
                 <div className={'p-5 text-white z-[2] '}>
                     <h1 className={'tracking-wider'}>{heading}</h1>
-                    <p className={''}>{message}</p>
-                    <button className={'px-8 py-2 border hover:bg-gray-500'} onClick={handleModalOn}>get in touch
+                    <p className={'tracking-wider'}>{message}</p>
+                    <button className={'tracking-wider px-8 py-2 border hover:bg-gray-500 mt-5'} onClick={handleModalOn}>get in touch
                     </button>
                 </div>
             </div>

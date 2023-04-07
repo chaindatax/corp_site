@@ -26,7 +26,7 @@ export default function Navbar() {
             title: "home",
             link: "/"
         }, {
-            title: "CTO as a Service",
+            title: "CTO",
             link: "/#cto"
         }, {
             title: "blockchain",
@@ -68,18 +68,19 @@ export default function Navbar() {
                     {navLinks.map((elm, index) => {
                         return (
                             // eslint-disable-next-line react/jsx-key
-                            <li className={'p-4 first-letter:capitalize'}><Link href={elm.link}>{elm.title}</Link></li>
+                            <li key={index} className={'p-4 first-letter:capitalize'}><Link
+                                href={elm.link}>{elm.title}</Link></li>
                         )
                     })}
-                    <li className={'p-4 first-letter:capitalize'}><Link href={'/'}
-                                                                        onClick={handleModalOn}>contact</Link></li>
+                    <li className={'p-4 first-letter:capitalize'}>
+                        <Link href={'/'} onClick={handleModalOn}>contact</Link></li>
                 </ul>
 
                 {modalOn && <ContactModal setVisible={setModalOn}/>}
 
                 {/*mobile button*/}
                 <div onClick={handleNav} className={'block sm:hidden z-10'}>
-                    {nav ? <AiOutlineClose size={'20'} style={{color: `${textColor}`}}/> :
+                    {nav ? <AiOutlineClose size={'20'} style={{color: 'white'}}/> :
                         <AiOutlineMenu size={'20'} style={{color: `${textColor}`}}/>
                     }
                 </div>
@@ -93,7 +94,7 @@ export default function Navbar() {
                         {navLinks.map((elm, index) => {
                             return (
                                 // eslint-disable-next-line react/jsx-key
-                                <li onClick={handleNav}
+                                <li key={index} onClick={handleNav}
                                     className={'p-4 text-4xxl hover:text-gray-500 first-letter:capitalize'}>
                                     <Link href={elm.link}>{elm.title}</Link></li>
                             )
