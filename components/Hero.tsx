@@ -19,7 +19,7 @@ export default function Hero({heading, message}: Props) {
         <section id={'hero'} className={'relative'}>
             <video autoPlay loop muted playsInline controls={false}
                    className={'absolute top-0 right-0 bottom-0 z-1 inset-0 w-screen h-screen object-cover'}>
-                <source src={'https://d1h0qth09443fp.cloudfront.net/public/Pexels_Videos_1943483.mp4'}
+                <source src={'https://d1h0qth09443fp.cloudfront.net/public/Splash.mp4'}
                         type={'video/mp4'}/>
                 Your browser does not support the video tag.
             </video>
