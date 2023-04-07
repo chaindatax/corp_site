@@ -97,7 +97,6 @@ export default function ContactModal({setVisible}: Props) {
                               className={'my-5 border-b border-gray-500 bg-black w-full text-gray-300 resize-none placeholder-gray-500 focus:placeholder-transparent'}>
                         </textarea>
                     <div>
-
                         <Link
                             href={`mailto:contact@chaindatax.com?subject=${getDefaultSubject()}&body=${getDefaultMessage()}`}
                             target={'_blank'}

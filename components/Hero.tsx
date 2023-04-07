@@ -31,8 +31,8 @@ export default function Hero({heading, message}: Props) {
 
                 <div className={'p-5 text-white z-[2] '}>
                     <h1 className={'tracking-wider'}>{heading}</h1>
-                    <p className={''}>{message}</p>
-                    <button className={'px-8 py-2 border hover:bg-gray-500'} onClick={handleModalOn}>get in touch
+                    <p className={'tracking-wider'}>{message}</p>
+                    <button className={'tracking-wider px-8 py-2 border hover:bg-gray-500 mt-5'} onClick={handleModalOn}>get in touch
                     </button>
                 </div>
             </div>

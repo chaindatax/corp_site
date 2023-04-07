@@ -26,7 +26,7 @@ export default function Navbar() {
             title: "home",
             link: "/"
         }, {
-            title: "CTO as a Service",
+            title: "CTO",
             link: "/#cto"
         }, {
             title: "blockchain",
