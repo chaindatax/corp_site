@@ -68,11 +68,12 @@ export default function Navbar() {
                     {navLinks.map((elm, index) => {
                         return (
                             // eslint-disable-next-line react/jsx-key
-                            <li key={index} className={'p-4 first-letter:capitalize'}><Link href={elm.link}>{elm.title}</Link></li>
+                            <li key={index} className={'p-4 first-letter:capitalize'}><Link
+                                href={elm.link}>{elm.title}</Link></li>
                         )
                     })}
-                    <li className={'p-4 first-letter:capitalize'}><Link href={'/'}
-                                                                        onClick={handleModalOn}>contact</Link></li>
+                    <li className={'p-4 first-letter:capitalize'}>
+                        <Link href={'/'} onClick={handleModalOn}>contact</Link></li>
                 </ul>
 
                 {modalOn && <ContactModal setVisible={setModalOn}/>}

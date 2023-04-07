@@ -31,7 +31,7 @@ export default function MachineLearning() {
                     <p>From image analysis and human activity recognition to semantic search and manual task automation,
                         we provide AI consulting services and develop custom artificial intelligence solutions that give
                         you a competitive edge</p>
-                    <div className={'my-4'}><CTAButton cta_message={'Talk to AI developers'}/></div>
+                    <div className={'my-4'}><CTAButton cta_message={'Talk to AI expert'}/></div>
                 </div>
                 {/*@ts-ignore*/}
                 <SectionContent content_details={content_details}/>
