@@ -12,7 +12,10 @@ module.exports = {
     theme: {
         extend: {
             fontFamily: {
-                sans: ['var(--font-neuehaas)']
+                sans: ['var(--font-neuehaas)'],
+                condensed: ['var(--font-condensed)'],
+                inter: ['var(--font-inter)'],
+                fancy: ['var(--font-kanit)'],
             }
         },
     },
