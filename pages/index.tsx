@@ -5,6 +5,7 @@ import CTO from "@/components/cto";
 import Blockchain from "@/components/blockchain";
 import MachineLearning from "@/components/machinelearning";
 import Section from "@/components/Section";
+import Cube from "@/components/cube";
 
 const inter = Inter({subsets: ['latin']})
 
@@ -24,6 +25,7 @@ export default function Home() {
                   message={'delivering custom solutions for sustainable growth'}/>
             {/*<Expertise/>*/}
             {/*<CaseStudies/>*/}
+            <Section component={<Cube/>}/>
             <Section component={<CTO/>}/>
             <Section component={<Blockchain/>}/>
             <Section component={<MachineLearning/>}/>
