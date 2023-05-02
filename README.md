@@ -6,3 +6,10 @@ Medias are stored on aws s3 (+ cloudfront) : aws1-chaidatax@chaindatax.com
 
 
 
+## References
+heavily inspired by <https://itrexgroup.com/services/cto-as-a-service/>
+
+boilerplate / tutorial from :<https://www.youtube.com/watch?v=HVyct9EUNP8>
+
+https://aymericbethencourt.com/
+
