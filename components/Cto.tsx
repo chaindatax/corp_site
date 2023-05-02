@@ -2,7 +2,7 @@ import CTAButton from "@/components/CTAButton";
 import SectionHeader from "@/components/section_header";
 import SectionContent from "@/components/section_content";
 
-export default function CTO() {
+export default function Cto() {
 
     const content_details =
         {
