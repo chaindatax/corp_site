@@ -10,7 +10,7 @@ export default function Footer() {
 
             <div>
                 <div className={'m-5 text-white '}>
-                    <div><h2 className={'normal-case first-letter:capitalize'}>
+                    <div><h2 className={'normal-case first-letter:capitalize text-right leading-loose tracking-wide'}>
                         we are a software development company that helps business embrace emerging tech for growth
                     </h2></div>
                 </div>
