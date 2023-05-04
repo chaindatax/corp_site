@@ -40,14 +40,16 @@ export default function Home() {
             {/*<Header/>*/}
             <Hero heading={'your trusted technology partner'}
                   message={'delivering custom solutions for sustainable growth'}/>
-            {/*<Expertise/>*/}
-            {/*<CaseStudies/>*/}
-            <Section component={<Cto/>}/>
-            <Section component={<Blockchain/>}/>
-            <Section component={<MachineLearning/>}/>
-            {/*<Realization/>*/}
-            {/*<ContactCTA/>*/}
-            {/*<IdeaRequest/>*/}
+            <div className={'grid grid-cols-1 justify-items-center'}>
+                <Cto/>
+                <Blockchain/>
+                <MachineLearning/>
+                {/*<Expertise/>*/}
+                {/*<CaseStudies/>*/}
+                {/*<Realization/>*/}
+                {/*<ContactCTA/>*/}
+                {/*<IdeaRequest/>*/}
+            </div>
             <Footer/>
         </div>
     )
