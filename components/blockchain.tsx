@@ -1,11 +1,14 @@
-import CTAButton from "@/components/CTAButton";
-import SectionHeader from "@/components/section_header";
-import SectionContent from "@/components/section_content";
+import Section from "@/components/Section";
 
 export default function Blockchain() {
 
-    const content_details = {
-        content:
+    const id = 'blockchain';
+    const title = 'Tap in the business benefits of';
+    const subtitle = 'Blockchain technology';
+    const bgImage = '/blockchain_header.png';
+    const text_introduction = 'Blockchain is a distributed ledger technology that allows for secure transactions and smart contracts to be executed without a third party. We help businesses leverage blockchain to automate their operations, reduce costs, and increase transparency.';
+    const cta_message = 'Talk to Blockchain expert';
+    const content_details =
             [
                 {
                     title: 'Blockchain Consulting',
@@ -27,24 +30,16 @@ export default function Blockchain() {
                 content: 'We will develop software that turns any of your assets — from art to securities — into unique, unreplicable tokens, so you can handily create, manage, and exchange your assets.'
             },
             ]
-    }
-
 
     return (
-        <section id={'blockchain'} className={'relative mb-24'}>
-            <SectionHeader title={'Tap in the business benefits of'}
-                           subtitle={'Blockchain technology'}
-                           bgImage={'/blockchain_header.png'}/>
-            <div className={'mx-5'}>
-                <div className={'max-w-2xl text-black text-justify mb-24'}>
-                    <p>Enjoy maximum transparency and never-failing security of data and transactions with our
-                        blockchain development services.</p>
-                    <div className={'my-4'}><CTAButton cta_message={'get the benefits of blockchain'}/></div>
-                </div>
-                {/*@ts-ignore*/}
-                <SectionContent content_details={content_details}/>
-            </div>
-        </section>
-
+        <Section
+            id={id}
+            title={title}
+            subtitle={subtitle}
+            bgImage={bgImage}
+            text_introduction={text_introduction}
+            cta_message={cta_message}
+            content_details={content_details}
+        />
     );
 }

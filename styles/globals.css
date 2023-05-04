@@ -32,6 +32,12 @@
     }
 }
 
+@layer components{
+    .custom-content-default {
+        @apply max-w-[1200px]
+    }
+}
+
 html,
 body {
     scroll-behavior: smooth;
