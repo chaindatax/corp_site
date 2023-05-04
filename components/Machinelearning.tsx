@@ -1,6 +1,6 @@
 import Section from "@/components/Section";
 
-export default function MachineLearning() {
+export default function Machinelearning() {
 
     const id = 'ml'
     const title = 'AI & Machine Learning'
