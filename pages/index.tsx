@@ -13,25 +13,25 @@ export default function Home() {
     return (
         <div>
             <Head>
-                <title>ChainDataX | your trusted technology partner</title>
+                <title>ChainDataX | Technology Partner, Blockchain, Machine Learning</title>
                 <meta
                     name="description"
-                    content="A software development company to help business embrace emerging tech for growth"
+                    content="Technology partner for Blockchain and Machine Learning"
                     key="desc"
                 />
                 <meta
                     property="og:title"
-                    content="ChainDataX"
+                    content="ChainDataX | Technology Partner, Blockchain, Machine Learning"
                 />
                 <meta
                     property="og:description"
-                    content="Your trusted technology partner"
+                    content="Technology partner for Blockchain and Machine Learning"
                 />
                 {/*todo add image / logo*/}
-                <meta
+                {/*<meta
                     property="og:image"
                     content="https://chaindatax.com/images/chaindatax.png"
-                />
+                />*/}
                 <meta name="viewport" content="width=device-width, initial-scale=1"/>
                 <link rel="icon" href="/favicon.ico"/>
             </Head>
