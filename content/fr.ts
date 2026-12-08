@@ -2,7 +2,7 @@ import type {Content} from './types'
 
 const fr = {
     meta: {
-        title: 'ChainDataX — Vincent Juge, CTO as a Service, IA & architecture logicielle',
+        title: 'ChainDataX | Vincent Juge, CTO as a Service, IA & architecture logicielle',
         description: "J'accompagne startups et PME pour concevoir, construire et piloter leurs produits logiciels : IA appliquée, product design, architecture et CTO à temps partagé.",
         ogLocale: 'fr_FR',
     },
@@ -21,7 +21,7 @@ const fr = {
     },
     hero: {
         heading: 'Votre partenaire technologique',
-        message: "Je conçois, construis et pilote des produits logiciels — avec l'IA au cœur.",
+        message: "Je conçois, construis et pilote des produits logiciels, avec l'IA au cœur.",
         cta: 'Me contacter',
     },
     pillars: [
@@ -37,7 +37,7 @@ const fr = {
                 {title: 'Intégration de LLM', content: 'Brancher les modèles de langage sur vos produits et vos données, de façon fiable, sécurisée et maîtrisée en coûts.'},
                 {title: 'Agents & automatisation', content: 'Concevoir des agents qui exécutent de vrais processus métier, avec les bons garde-fous et une supervision humaine.'},
                 {title: 'RAG & données', content: 'Exploiter vos documents et votre connaissance interne grâce à la recherche augmentée et à des pipelines de données solides.'},
-                {title: 'AI-native engineering', content: "Faire entrer l'IA dans le cycle de développement : spécifications, code, revue, tests — pour livrer plus vite sans perdre en qualité."},
+                {title: 'AI-native engineering', content: "Faire entrer l'IA dans le cycle de développement (spécifications, code, revue, tests) pour livrer plus vite sans perdre en qualité."},
             ],
         },
         {
@@ -84,10 +84,10 @@ const fr = {
     ],
     about: {
         title: 'À propos',
-        text: "Je suis Vincent Juge, fondateur de ChainDataX. Ancien CTO, j'aide les entreprises — en particulier dans la banque et la gestion d'actifs — à concevoir, construire et livrer des produits d'IA, du besoin jusqu'à la production, et à constituer l'équipe qui les porte.",
+        text: "Je suis Vincent Juge, fondateur de ChainDataX. Ancien CTO, j'aide les entreprises, en particulier dans la banque et la gestion d'actifs, à concevoir, construire et livrer des produits d'IA, du besoin jusqu'à la production, et à constituer l'équipe qui les porte.",
         highlights: [
             {title: 'Responsabilité de bout en bout', content: "Je conduis des produits d'IA du besoin à la production : cadrage, architecture, arbitrages « build vs buy », puis une livraison pilotée par les spécifications et accélérée par l'IA."},
-            {title: 'IA générative et agents, construits — pas seulement conseillés', content: "J'ai conçu et bâti des plateformes d'IA générative et d'agents : RAG, text-to-SQL, MCP."},
+            {title: 'IA générative et agents : construits, pas seulement conseillés', content: "J'ai conçu et bâti des plateformes d'IA générative et d'agents : RAG, text-to-SQL, MCP."},
             {title: 'Une confiance éprouvée en finance régulée', content: "Une longue expérience de la banque et de la gestion d'actifs, où sécurité, conformité et traçabilité font partie de ma manière de livrer."},
         ],
         linkedinLabel: 'Mon parcours sur LinkedIn',

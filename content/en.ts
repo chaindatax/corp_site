@@ -2,7 +2,7 @@ import type {Content} from './types'
 
 const en = {
     meta: {
-        title: 'ChainDataX — Vincent Juge, Fractional CTO, AI & Software Architecture',
+        title: 'ChainDataX | Vincent Juge, Fractional CTO, AI & Software Architecture',
         description: 'I help startups and SMEs design, build and run their software products: applied AI, product design, architecture and fractional CTO services.',
         ogLocale: 'en_US',
     },
@@ -21,7 +21,7 @@ const en = {
     },
     hero: {
         heading: 'Your technology partner',
-        message: 'I design, build and lead software products — with AI at the core.',
+        message: 'I design, build and lead software products, with AI at the core.',
         cta: 'Get in touch',
     },
     pillars: [
@@ -34,10 +34,10 @@ const en = {
             image: '/ml_header.png',
             items: [
                 {title: 'AI strategy', content: 'Identify high-impact use cases, assess feasibility and risk, and build a realistic roadmap.'},
-                {title: 'LLM integration', content: 'Connect language models to your products and data — reliably, securely and cost-effectively.'},
+                {title: 'LLM integration', content: 'Connect language models to your products and data in a reliable, secure and cost-effective way.'},
                 {title: 'Agents & automation', content: 'Design agents that run real business processes, with the right guardrails and human oversight.'},
                 {title: 'RAG & data', content: 'Put your documents and internal knowledge to work with retrieval-augmented generation and solid data pipelines.'},
-                {title: 'AI-native engineering', content: 'Bring AI into the development lifecycle — specs, code, review, testing — to ship faster without losing quality.'},
+                {title: 'AI-native engineering', content: 'Bring AI into the development lifecycle (specs, code, review, testing) to ship faster without losing quality.'},
             ],
         },
         {
@@ -84,10 +84,10 @@ const en = {
     ],
     about: {
         title: 'About me',
-        text: "I'm Vincent Juge, founder of ChainDataX. A former CTO, I help companies — especially in banking and asset management — design, build and ship AI products from business need to production, and build the team around them.",
+        text: "I'm Vincent Juge, founder of ChainDataX. A former CTO, I help companies, especially in banking and asset management, design, build and ship AI products from business need to production, and build the team around them.",
         highlights: [
             {title: 'End-to-end ownership', content: 'I take AI products from business need to production: framing, architecture, build-vs-buy decisions, then spec-driven, AI-accelerated delivery.'},
-            {title: 'GenAI and agents — built, not just advised', content: 'I have designed and built GenAI and agent platforms: RAG, text-to-SQL, MCP.'},
+            {title: 'GenAI and agents: built, not just advised', content: 'I have designed and built GenAI and agent platforms: RAG, text-to-SQL, MCP.'},
             {title: 'Trusted in regulated finance', content: 'Deep experience in banking and asset management, where security, compliance and traceability are part of how I ship.'},
         ],
         linkedinLabel: 'My background on LinkedIn',
