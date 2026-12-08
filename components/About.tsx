@@ -8,13 +8,16 @@ interface Props {
 
 export default function About({about}: Props) {
     return (
-        <section id={'about'} className={'my-24 w-full custom-content-default scroll-mt-20'}>
+        <section id={'about'} className={'my-24 w-full custom-content-default scroll-mt-24'}>
             <div className={'mx-5'}>
                 <h2 className={'text-black mb-8'}>{about.title}</h2>
                 <p className={'text-black'}>{about.text}</p>
                 <ul className={'mt-8 grid grid-cols-1 md:grid-cols-3 gap-6'}>
-                    {about.highlights.map((highlight, index) => (
-                        <li key={index} className={'border-l-4 border-blue-500 pl-4 text-gray-600'}>{highlight}</li>
+                    {about.highlights.map((highlight) => (
+                        <li key={highlight.title} className={'border-l-4 border-blue-500 pl-4'}>
+                            <h4 className={'text-blue-500'}>{highlight.title}</h4>
+                            <p className={'text-gray-600'}>{highlight.content}</p>
+                        </li>
                     ))}
                 </ul>
                 <Link href={about.linkedinUrl} target={'_blank'} rel={'noopener noreferrer'}

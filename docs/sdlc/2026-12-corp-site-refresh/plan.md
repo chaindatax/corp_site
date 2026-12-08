@@ -153,3 +153,5 @@ nouveau le sitemap.
 - `tsconfig.json` passe à `target: ES2017` ; Next a ajusté `moduleResolution`, `jsx` et `include`.
 - `README.md` : on retire la référence « heavily inspired by itrexgroup ». L'inspiration design est suivie dans
   l'intent design.
+- Section « À propos » : les points forts passent du format `string[]` au format `{title, content}[]`, pour accueillir
+  les 3 points forts fournis par le PO le 2026-12-08. La bio reprend uniquement des éléments qu'il a fournis.

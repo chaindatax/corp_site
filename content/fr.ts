@@ -84,11 +84,11 @@ const fr = {
     ],
     about: {
         title: 'À propos',
-        text: 'Je suis Vincent Juge, fondateur de ChainDataX. [À COMPLÉTER : 2–3 phrases sur ton parcours — années d’expérience, types de rôles (CTO, architecte, lead…), secteurs — sans citer de clients.]',
+        text: "Je suis Vincent Juge, fondateur de ChainDataX. Ancien CTO, j'aide les entreprises — en particulier dans la banque et la gestion d'actifs — à concevoir, construire et livrer des produits d'IA, du besoin jusqu'à la production, et à constituer l'équipe qui les porte.",
         highlights: [
-            '[À COMPLÉTER]',
-            '[À COMPLÉTER]',
-            '[À COMPLÉTER] (ex. : basé à Rouen, missions en France et à distance)',
+            {title: 'Responsabilité de bout en bout', content: "Je conduis des produits d'IA du besoin à la production : cadrage, architecture, arbitrages « build vs buy », puis une livraison pilotée par les spécifications et accélérée par l'IA."},
+            {title: 'IA générative et agents, construits — pas seulement conseillés', content: "J'ai conçu et bâti des plateformes d'IA générative et d'agents : RAG, text-to-SQL, MCP."},
+            {title: 'Une confiance éprouvée en finance régulée', content: "Une longue expérience de la banque et de la gestion d'actifs, où sécurité, conformité et traçabilité font partie de ma manière de livrer."},
         ],
         linkedinLabel: 'Mon parcours sur LinkedIn',
         linkedinUrl: 'https://www.linkedin.com/in/vincentjuge/',

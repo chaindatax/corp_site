@@ -23,7 +23,7 @@ export default function Section({pillar, contact}: Props) {
             }}
             className={'w-full flex justify-center'}
         >
-            <section id={pillar.id} className={'my-24 w-full custom-content-default scroll-mt-20'}>
+            <section id={pillar.id} className={'my-24 w-full custom-content-default scroll-mt-24'}>
                 {/* header */}
                 <div className={`relative flex items-center h-[400px] px-4 md:pl-32 mb-24 ${pillar.image ? '' : 'bg-black'}`}>
                     {pillar.image && (

@@ -25,8 +25,13 @@ export default function Navbar({lang, nav, contact}: Props) {
 
         const onScroll = () => setScrolled(window.scrollY >= 90)
         onScroll()
+        // When landing on an anchor (e.g. /fr#about), the browser may scroll before hydration.
+        const frame = requestAnimationFrame(onScroll)
         window.addEventListener('scroll', onScroll)
-        return () => window.removeEventListener('scroll', onScroll)
+        return () => {
+            cancelAnimationFrame(frame)
+            window.removeEventListener('scroll', onScroll)
+        }
     }, [])
 
     const openContact = () => {

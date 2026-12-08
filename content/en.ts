@@ -84,11 +84,11 @@ const en = {
     ],
     about: {
         title: 'About me',
-        text: "I'm Vincent Juge, founder of ChainDataX. [TO COMPLETE: 2–3 sentences on your background — years of experience, roles (CTO, architect, lead…), industries — without naming clients.]",
+        text: "I'm Vincent Juge, founder of ChainDataX. A former CTO, I help companies — especially in banking and asset management — design, build and ship AI products from business need to production, and build the team around them.",
         highlights: [
-            '[TO COMPLETE]',
-            '[TO COMPLETE]',
-            '[TO COMPLETE] (e.g. based in Rouen, France — on-site and remote engagements)',
+            {title: 'End-to-end ownership', content: 'I take AI products from business need to production: framing, architecture, build-vs-buy decisions, then spec-driven, AI-accelerated delivery.'},
+            {title: 'GenAI and agents — built, not just advised', content: 'I have designed and built GenAI and agent platforms: RAG, text-to-SQL, MCP.'},
+            {title: 'Trusted in regulated finance', content: 'Deep experience in banking and asset management, where security, compliance and traceability are part of how I ship.'},
         ],
         linkedinLabel: 'My background on LinkedIn',
         linkedinUrl: 'https://www.linkedin.com/in/vincentjuge/',

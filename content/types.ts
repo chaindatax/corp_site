@@ -46,7 +46,7 @@ export type Content = {
     about: {
         title: string
         text: string
-        highlights: string[]
+        highlights: Item[]
         linkedinLabel: string
         linkedinUrl: string
     }
