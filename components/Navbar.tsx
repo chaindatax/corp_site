@@ -1,108 +1,81 @@
-import Link from "next/link";
-import {AiOutlineClose, AiOutlineMenu} from "react-icons/ai";
-import {useEffect, useState} from "react";
-import ContactModal from "@/components/ContactModal";
+'use client'
 
-export default function Navbar() {
+import Link from 'next/link'
+import {AiOutlineClose, AiOutlineMenu} from 'react-icons/ai'
+import {useEffect, useState} from 'react'
+import ContactModal from '@/components/ContactModal'
+import LanguageSwitcher from '@/components/LanguageSwitcher'
+import type {Content} from '@/content/types'
+import type {Locale} from '@/lib/locales'
 
-    const [nav, setNav] = useState(false)
-    const [color, setColor] = useState('transparent')
-    const [textColor, setTextColor] = useState('white')
+interface Props {
+    lang: Locale
+    nav: Content['nav']
+    contact: Content['contact']
+}
 
+export default function Navbar({lang, nav, contact}: Props) {
+    const [menuOpen, setMenuOpen] = useState(false)
+    const [scrolled, setScrolled] = useState(false)
     const [modalOn, setModalOn] = useState(false)
 
-    const handleModalOn = () => {
-        setModalOn(!modalOn)
-        handleNav()
-        // console.log("change modal:", modalOn)
-    }
-
-    const handleNav = () => {
-        setNav(!nav)
-    }
-
-    const navLinks = [
-        {
-            title: "home",
-            link: "/"
-        }, {
-            title: "CTO",
-            link: "/#cto"
-        }, {
-            title: "blockchain",
-            link: "/#blockchain"
-        }, {
-            title: "AI",
-            link: "/#ml"
-        }, /*{
-            title: "blog",
-            link: "/"
-        }, {
-            title: "about",
-            link: "/"
-        },*/
-
-    ]
-
     useEffect(() => {
-        const changeColor = () => {
-            if (window.scrollY >= 90) {
-                setColor('white')
-                setTextColor('black')
-            } else {
-                setColor('transparent')
-                setTextColor('white')
-            }
-        }
-        window.addEventListener('scroll', changeColor)
-    }, []);
+        console.log('%cWelcome to ChainDataX', 'font-size: 20px; background-color:blue; color:white')
+        console.log('%ccontact: contact (at) chaindatax (dot) com', 'font-size: 15px; background-color:blue; color:white')
+
+        const onScroll = () => setScrolled(window.scrollY >= 90)
+        onScroll()
+        window.addEventListener('scroll', onScroll)
+        return () => window.removeEventListener('scroll', onScroll)
+    }, [])
+
+    const openContact = () => {
+        setMenuOpen(false)
+        setModalOn(true)
+    }
+
+    const textColor = scrolled ? 'text-black' : 'text-white'
 
     return (
-        <div id={'navbar'} style={{backgroundColor: `${color}`}}
-             className={'fixed left-0 top-0 w-full z-10 ease-in duration-300'}>
-            <div className={'custom-content-default m-auto flex justify-between items-center p-4 text-white'}>
-                <Link href={'/'}>
-                    <h1 style={{color: `${textColor}`}} className={'font-bold text-4xl'}>ChainDataX <p className={'blink inline'}>_</p></h1>
+        <div id={'navbar'}
+             className={`fixed left-0 top-0 w-full z-10 ease-in duration-300 ${scrolled ? 'bg-white' : 'bg-transparent'}`}>
+            <div className={`custom-content-default m-auto flex justify-between items-center p-4 ${textColor}`}>
+                <Link href={`/${lang}`}>
+                    <span className={'font-bold text-3xl md:text-4xl'}>ChainDataX <span className={'blink inline'}>_</span></span>
                 </Link>
-                <ul style={{color: `${textColor}`}} className={'hidden sm:flex'}>
-                    {navLinks.map((elm, index) => {
-                        return (
-                            // eslint-disable-next-line react/jsx-key
-                            <li key={index} className={'p-4 first-letter:capitalize'}><Link
-                                href={elm.link}>{elm.title}</Link></li>
-                        )
-                    })}
-                    <li className={'p-4 first-letter:capitalize'}>
-                        <Link href={'/'} onClick={handleModalOn}>contact</Link></li>
+                <ul className={'hidden md:flex items-center'}>
+                    {nav.links.map((link) => (
+                        <li key={link.href} className={'p-4'}><Link href={link.href}>{link.label}</Link></li>
+                    ))}
+                    <li className={'p-4'}>
+                        <button type={'button'} onClick={openContact}>{nav.contact}</button>
+                    </li>
+                    <li className={'p-4'}><LanguageSwitcher lang={lang} label={nav.languageSwitch}/></li>
                 </ul>
 
-                {modalOn && <ContactModal setVisible={setModalOn}/>}
+                {modalOn && <ContactModal labels={contact} onClose={() => setModalOn(false)}/>}
 
-                {/*mobile button*/}
-                <div onClick={handleNav} className={'block sm:hidden z-10'}>
-                    {nav ? <AiOutlineClose size={'20'} style={{color: 'white'}}/> :
-                        <AiOutlineMenu size={'20'} style={{color: `${textColor}`}}/>
-                    }
-                </div>
-                {/*mobile menu*/}
+                {/* mobile button */}
+                <button type={'button'} onClick={() => setMenuOpen(!menuOpen)} className={'block md:hidden z-10'}
+                        aria-label={menuOpen ? nav.closeMenu : nav.openMenu} aria-expanded={menuOpen}>
+                    {menuOpen ? <AiOutlineClose size={20} className={'text-white'}/> : <AiOutlineMenu size={20}/>}
+                </button>
+                {/* mobile menu */}
                 <div
-                    className={
-                        nav ? 'sm:hidden absolute top-0 left-0 bottom-0 right-0 flex justify-center items-center w-full h-screen bg-black text-center ease-in duration-300'
-                            : 'sm:hidden absolute top-0 -left-full bottom-0 right-0 flex justify-center items-center w-full h-screen bg-black text-center ease-in duration-300'
-                    }>
+                    className={`md:hidden absolute top-0 bottom-0 right-0 flex justify-center items-center w-full h-screen bg-black text-white text-center ease-in duration-300 ${menuOpen ? 'left-0' : '-left-full invisible'}`}>
                     <ul>
-                        {navLinks.map((elm, index) => {
-                            return (
-                                // eslint-disable-next-line react/jsx-key
-                                <li key={index} onClick={handleNav}
-                                    className={'p-4 text-4xxl hover:text-gray-500 first-letter:capitalize'}>
-                                    <Link href={elm.link}>{elm.title}</Link></li>
-                            )
-                        })}
-
-                        <li onClick={handleModalOn}
-                            className={'p-4 text-4xxl hover:text-gray-500 first-letter:capitalize'}><Link
-                            href={'/'}>contact</Link></li>
+                        {nav.links.map((link) => (
+                            <li key={link.href} onClick={() => setMenuOpen(false)}
+                                className={'p-4 text-4xl hover:text-gray-500'}>
+                                <Link href={link.href}>{link.label}</Link>
+                            </li>
+                        ))}
+                        <li className={'p-4 text-4xl hover:text-gray-500'}>
+                            <button type={'button'} onClick={openContact}>{nav.contact}</button>
+                        </li>
+                        <li className={'p-4 text-2xl flex justify-center'}>
+                            <LanguageSwitcher lang={lang} label={nav.languageSwitch}/>
+                        </li>
                     </ul>
                 </div>
             </div>
