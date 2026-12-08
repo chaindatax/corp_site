@@ -87,12 +87,12 @@ const en = {
         text: [
             "I'm Vincent Jugé, founder of ChainDataX.",
             'A former CTO, I help companies design, build and ship AI products, from business need to production.',
-            'I have deep experience in banking and asset management, and I can build the team around the product.',
+            'I work across industries, with strong experience in demanding environments such as banking. I can also build the team around the product.',
         ],
         highlights: [
             {title: 'End-to-end ownership', content: 'I take AI products from business need to production: framing, architecture, build-vs-buy decisions, then spec-driven, AI-accelerated delivery.'},
             {title: 'GenAI and agents: built, not just advised', content: 'I have designed and built GenAI and agent platforms: RAG, text-to-SQL, MCP.'},
-            {title: 'Trusted in regulated finance', content: 'Deep experience in banking and asset management, where security, compliance and traceability are part of how I ship.'},
+            {title: 'Trusted in regulated environments', content: 'Deep experience in regulated environments, banking in particular, where security, compliance and traceability are part of how I ship.'},
         ],
         linkedinLabel: 'My LinkedIn profile',
         linkedinUrl: 'https://www.linkedin.com/in/vincentjuge/',
