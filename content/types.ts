@@ -45,8 +45,10 @@ export type Content = {
     pillars: Pillar[]
     about: {
         title: string
-        text: string
+        /** One entry per paragraph. */
+        text: string[]
         highlights: Item[]
+        /** Accessible name of the icon-only LinkedIn link. */
         linkedinLabel: string
         linkedinUrl: string
     }

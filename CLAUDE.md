@@ -20,7 +20,7 @@ same commit. See `docs/sdlc/README.md`.
 
 ## Architecture
 
-ChainDataX corporate site (Vincent Juge, hosted on Vercel): Next.js 16 **App Router**, React 19, TypeScript (strict),
+ChainDataX corporate site (Vincent Jugé, hosted on Vercel): Next.js 16 **App Router**, React 19, TypeScript (strict),
 Tailwind CSS 3.4, framer-motion. The `@/*` import alias maps to the repo root.
 
 - **i18n:** one-page site served at `/fr` and `/en` (`app/[lang]/`, statically generated, `dynamicParams = false`).

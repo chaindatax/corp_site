@@ -1,6 +1,6 @@
 # Intent: refonte du site corporate ChainDataX
 
-- **Initiateur / Product owner :** Vincent Juge
+- **Initiateur / Product owner :** Vincent Jugé
 - **Date :** 2026-12-08 (mis à jour le 2026-12-08 après revue PO)
 - **Statut :** ACCEPTÉ par le PO le 2026-12-08 — à committer (étape 1 : Plan terminée → étape 2 : `spec.md`)
 
@@ -26,7 +26,7 @@ Le site actuel (chaindatax.com, en ligne depuis 2023) ne reflète plus l'offre :
 Un site **one-page, bilingue FR/EN, à la première personne**. Un visiteur (dirigeant, CEO de startup ou de PME,
 investisseur, DSI) comprend en moins de 10 secondes :
 
-1. **Qui je suis :** Vincent Juge, partenaire technologique senior et AI-native, qui aide à concevoir, construire
+1. **Qui je suis :** Vincent Jugé, partenaire technologique senior et AI-native, qui aide à concevoir, construire
    et piloter des produits logiciels. ChainDataX est la structure.
 2. **Ce que je fais.** Les 4 piliers ont été validés :
    - **IA appliquée :** stratégie IA, intégration de LLM, agents, RAG, automatisation, IA dans le SDLC

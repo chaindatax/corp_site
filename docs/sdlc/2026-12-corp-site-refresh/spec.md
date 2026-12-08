@@ -132,7 +132,7 @@ dans `content/*.ts`.
 
 | | FR | EN |
 |---|---|---|
-| title | ChainDataX — Vincent Juge, CTO as a Service, IA & architecture logicielle | ChainDataX — Vincent Juge, Fractional CTO, AI & Software Architecture |
+| title | ChainDataX — Vincent Jugé, CTO as a Service, IA & architecture logicielle | ChainDataX — Vincent Jugé, Fractional CTO, AI & Software Architecture |
 | description | J'accompagne startups et PME pour concevoir, construire et piloter leurs produits logiciels : IA appliquée, product design, architecture et CTO à temps partagé. | I help startups and SMEs design, build and run their software products: applied AI, product design, architecture and fractional CTO services. |
 
 ### 4.2 Hero
@@ -221,9 +221,9 @@ dans `content/*.ts`.
 
 - **Titre :** FR « À propos » / EN « About me »
 - **Texte :**
-  - FR : « Je suis Vincent Juge, fondateur de ChainDataX. `[À COMPLÉTER : 2–3 phrases sur ton parcours — années
+  - FR : « Je suis Vincent Jugé, fondateur de ChainDataX. `[À COMPLÉTER : 2–3 phrases sur ton parcours — années
     d'expérience, types de rôles (CTO, architecte, lead…), secteurs — sans citer de clients.]` »
-  - EN : « I'm Vincent Juge, founder of ChainDataX. `[TO COMPLETE: same, in English.]` »
+  - EN : « I'm Vincent Jugé, founder of ChainDataX. `[TO COMPLETE: same, in English.]` »
 - **Points forts** (3 puces) : `[À COMPLÉTER]`, par exemple « Basé à Rouen, missions en France et à distance ».
 - **Lien :** FR « Mon parcours sur LinkedIn » / EN « My background on LinkedIn »
   → https://www.linkedin.com/in/vincentjuge/

@@ -1,6 +1,6 @@
 # Intent: refonte visuelle du site corporate ChainDataX
 
-- **Initiateur / Product owner :** Vincent Juge
+- **Initiateur / Product owner :** Vincent Jugé
 - **Date :** 2026-12-08
 - **Statut :** BROUILLON — à instruire après la mise en ligne de [`2026-12-corp-site-refresh`](../2026-12-corp-site-refresh/intent.md)
 

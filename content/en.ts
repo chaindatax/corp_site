@@ -2,7 +2,7 @@ import type {Content} from './types'
 
 const en = {
     meta: {
-        title: 'ChainDataX | Vincent Juge, Fractional CTO, AI & Software Architecture',
+        title: 'ChainDataX | Vincent Jugé, Fractional CTO, AI & Software Architecture',
         description: 'I help startups and SMEs design, build and run their software products: applied AI, product design, architecture and fractional CTO services.',
         ogLocale: 'en_US',
     },
@@ -84,13 +84,17 @@ const en = {
     ],
     about: {
         title: 'About me',
-        text: "I'm Vincent Juge, founder of ChainDataX. A former CTO, I help companies, especially in banking and asset management, design, build and ship AI products from business need to production, and build the team around them.",
+        text: [
+            "I'm Vincent Jugé, founder of ChainDataX.",
+            'A former CTO, I help companies design, build and ship AI products, from business need to production.',
+            'I have deep experience in banking and asset management, and I can build the team around the product.',
+        ],
         highlights: [
             {title: 'End-to-end ownership', content: 'I take AI products from business need to production: framing, architecture, build-vs-buy decisions, then spec-driven, AI-accelerated delivery.'},
             {title: 'GenAI and agents: built, not just advised', content: 'I have designed and built GenAI and agent platforms: RAG, text-to-SQL, MCP.'},
             {title: 'Trusted in regulated finance', content: 'Deep experience in banking and asset management, where security, compliance and traceability are part of how I ship.'},
         ],
-        linkedinLabel: 'My background on LinkedIn',
+        linkedinLabel: 'My LinkedIn profile',
         linkedinUrl: 'https://www.linkedin.com/in/vincentjuge/',
     },
     contact: {
