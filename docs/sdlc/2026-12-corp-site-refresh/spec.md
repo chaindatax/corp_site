@@ -112,12 +112,15 @@ L'alternative d'un vrai formulaire (Server Action + SendGrid) a été écartée.
 
 ## 3. Structure de la page (dans l'ordre)
 
-1. **Navbar** : logo et ancres (IA · Produit · Architecture · CTO · À propos), contact, `FR | EN`.
+Les piliers sont classés par niveau de valeur, du plus stratégique au plus opérationnel (décision PO du 2026-12-08).
+
+
+1. **Navbar** : logo et ancres (CTO · IA · Architecture · Produit · À propos), contact, `FR | EN`.
 2. **Hero** : titre, sous-titre, CTA « Me contacter ».
-3. **IA appliquée** (`#ai`)
-4. **Product design & build** (`#product`)
+3. **CTO as a Service & engineering management** (`#cto`)
+4. **IA appliquée** (`#ai`)
 5. **Architecture** (`#architecture`)
-6. **CTO as a Service & engineering management** (`#cto`)
+6. **Product design & build** (`#product`)
 7. **À propos** (`#about`)
 8. **Footer**
 
